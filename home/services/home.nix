@@ -67,7 +67,6 @@
     sessionVariables = lib.mkMerge [
       {
         IPYTHONDIR = "${config.xdg.dataHome}/ipython";
-        LD_LIBRARY_PATH = "${pkgs.stdenv.cc.cc.lib}/lib";
         LESSHISTFILE = "${config.xdg.stateHome}/less/history";
         MYPY_CACHE_DIR = "${config.xdg.cacheHome}/mypy";
         NH_SHOW_ACTIVATION_LOGS = "1";
