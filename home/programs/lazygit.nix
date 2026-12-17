@@ -33,7 +33,7 @@
         overrideGpg = true;
 
         log = {
-          order = "default";
+          order = "date-order";
         };
       };
 
