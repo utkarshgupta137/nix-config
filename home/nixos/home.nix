@@ -26,4 +26,14 @@
     username = "utkarsh";
     homeDirectory = "/home/utkarsh";
   };
+
+  # Make the trash folder searchable in GNOME
+  xdg.desktopEntries.trash = {
+    name = "Trash";
+    comment = "Open the trash folder";
+    exec = "nautilus --new-window trash:///";
+    icon = "user-trash";
+    categories = [ "Utility" ];
+    settings.Keywords = "trash;wastebasket;rubbish;bin;deleted;";
+  };
 }
