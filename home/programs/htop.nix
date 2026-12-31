@@ -26,7 +26,6 @@
       ];
       highlight_base_name = true;
       highlight_changes = true;
-      hide_userland_threads = false;
       shadow_distribution_path_prefix = true;
       shadow_other_users = true;
       show_thread_names = true;
