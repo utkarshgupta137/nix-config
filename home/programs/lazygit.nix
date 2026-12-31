@@ -14,6 +14,7 @@
         };
 
         showNumstatInFilesView = true;
+        separateStagedAndUnstagedFiles = false;
         nerdFontsVersion = "3";
         commitHashLength = 7;
         showBranchCommitHash = true;
